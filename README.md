@@ -45,4 +45,4 @@ A collection of my open-source contributions, projects I've worked on, and impro
 
 ---
 
-*This catalogue is continuously updated as I contribute to more open-source projects.*
+*This catalogue is continuously updated as I contribute to more open-source projects. Does not include projects with friends or family.*
